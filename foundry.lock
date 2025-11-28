@@ -1,0 +1,14 @@
+{
+  "lib/chimera": {
+    "rev": "d5cf52bc5bbf75f988f8aada23fd12d0bcf7798a"
+  },
+  "lib/forge-std": {
+    "rev": "035de35f5e366c8d6ed142aec4ccb57fe2dd87d4"
+  },
+  "lib/openzeppelin-contracts": {
+    "rev": "72c152dc1c41f23d7c504e175f5b417fccc89426"
+  },
+  "lib/openzeppelin-contracts-upgradeable": {
+    "rev": "4f569a4b2a16d7899960ddeb6af643d4564093b8"
+  }
+}
